@@ -45,13 +45,13 @@ EMAIL_PASSWORD=your_app_password_here
 Create a `products.csv` file with the following columns:
 
 ```csv
-name,url,alert_price
+product,url,alert_price
 Book Title,https://books.toscrape.com/catalogue/book_123/index.html,15.00
 Another Book,https://books.toscrape.com/catalogue/book_456/index.html,20.00
 ```
 
 **Columns:**
-- `name`: Product name for identification
+- `product`: Product name for identification
 - `url`: Full URL to the product page
 - `alert_price`: Price threshold for alerts (you'll be notified if price drops below this)
 
@@ -101,7 +101,7 @@ Add this line:
 3. Set trigger (e.g., Daily at 9:00 AM)
 4. Action: Start a program
 5. Program: `python.exe`
-6. Arguments: `C:\path\to\price_tracker.py`
+6. Arguments: `C:\path\to\main.py`
 
 ## Output
 
@@ -110,7 +110,7 @@ Add this line:
 The script appends tracking data:
 
 ```csv
-name,url,alert_price,price,alert
+product,url,alert_price,price,alert
 Book Title,https://books.toscrape.com/...,15.00,12.99,True
 Another Book,https://books.toscrape.com/...,20.00,22.50,False
 ```
